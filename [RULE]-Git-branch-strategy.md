@@ -1,4 +1,4 @@
-### -Strategy-
+## Strategy
 
 **main**
 
@@ -20,7 +20,7 @@
 
 출시 버전에서 발생한 버그를 수정하는 브랜치 
 
-### -Branch 예시-
+## Branch 예시
 
 ```bash
 전체 lowcase로 작성
@@ -47,5 +47,5 @@ main tag 1.1
 
 ```
 
-### -실제 개발 환경에서 사용한 branch 전략-
+## 실제 개발 환경에서 사용한 branch 전략
 ![image](https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/assets/101622086/93a40075-ed9e-46e6-94eb-1824ba65e48c)
