@@ -44,3 +44,6 @@ main tag 1.1
 ㄴ hotfix
 
 ```
+
+실제 개발 환경에서 사용한 branch 전략
+![image](https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/assets/101622086/93a40075-ed9e-46e6-94eb-1824ba65e48c)
