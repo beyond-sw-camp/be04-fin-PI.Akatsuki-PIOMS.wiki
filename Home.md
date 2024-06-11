@@ -3,11 +3,12 @@
 ## Team PI-Akatsuki 입니다.
 
 공급망관리를 위한 주문관리 시스템 프로젝트 PIOMS는
-Team name PI + 주문관리 ERP인 OMS를 합친 합성어입니다.
+Team name PI + 주문관리 ERP인 OMS를 합친 합성어입니다.<br>
 PIOMS 로고에 매미가 있는 이유는
 PIOMS를 한국말로 발음했을 때 매미소리와 비슷하여 매미로 정했습니다.
 
->>>>>>>>>>>>>>>>>>
-오른쪽 메뉴를 이용해주세요!!
->>>>>>>>>>>>>>>>>>
+\>>>>>>>>>>>>>>>>>>\
+오른쪽 메뉴를 이용해주세요!!<br>
+\>>>>>>>>>>>>>>>>>>\
+<br><br>
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fbeyond-sw-camp%2Fbe04-fin-PI.Akatsuki-PIOMS%2Fwiki&count_bg=%23723DC8&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
