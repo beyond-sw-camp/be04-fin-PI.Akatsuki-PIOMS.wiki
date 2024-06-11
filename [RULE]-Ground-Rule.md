@@ -33,11 +33,3 @@
 # Branch & Pull Request & Release & Deploy 관련
 
 ---
-
-[[Git Branch 전략](https://www.notion.so/Git-Branch-3fb9bf1694f44d52b342c5afd2f67a5c?pvs=21)](https://www.notion.so/Git-Branch-3fb9bf1694f44d52b342c5afd2f67a5c?pvs=21) 
-
-1. Release(Main Branch로 Merge)는 목요일 저녁에 진행된다. 다같이 있어야 함! 
-    1. Main으로 독립 배포 금지.
-    2. Hotfix(브랜치 전략)는 2명 이상의 동의를 받는다.
-2. 리뷰는 내가 듣고싶은 뉘앙스의 내용으로 남기고, 명령형보다는 청유형을 사용해 주.실.래.요?!
-3. 통합(merge)은 테스트 적용되면 수행한다.
