@@ -7,4 +7,5 @@
 ### DB DDD설계 (기획 이후 수정사항 미반영)
 ![image](https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/assets/101622086/897dee18-2239-4274-b9f9-a9dcc3467a60)
 
-### 
+### DB ERD 모델링
+![image](https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/assets/101622086/b8765f26-cbdb-4972-972e-f8c445c5b844)
