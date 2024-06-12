@@ -18,6 +18,8 @@ PIOMS를 한국말로 발음했을 때 매미소리와 비슷하여 매미로 �
 <br><br>
 <div align="right">
 
+### 문서와 기획부분은 상단 메뉴에 <>Code를 누르시면 Readme.md에서 보실 수 있습니다.
+
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fbeyond-sw-camp%2Fbe04-fin-PI.Akatsuki-PIOMS%2Fwiki&count_bg=%23723DC8&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
 </div>
