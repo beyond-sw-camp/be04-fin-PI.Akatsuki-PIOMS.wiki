@@ -40,7 +40,7 @@ main tag 1.1
       ㄴ 0.1
       ㄴ 0.2
    ㄴ feature(폴더)
-      ㄴ 기등들
+      ㄴ 기능들
       ㄴ login
       ㄴ category
 ㄴ hotfix
