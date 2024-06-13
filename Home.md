@@ -2,6 +2,12 @@
 
 <br>
 
+<div align="center">
+	
+![PIOMS_로고](https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/assets/149561287/c73fe627-caa9-4a4f-ac14-5545b72c0b8e)
+
+</div>
+
 ## "Team PI-Akatsuki" 입니다.
 
 <br>
