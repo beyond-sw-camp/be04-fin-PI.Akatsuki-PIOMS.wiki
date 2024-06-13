@@ -13,7 +13,8 @@
 ### **💎 Team Slogan 💎**
 
 > **가치를 같이할 때  더 좋은 “가.치”가 된다.**
->
+
+> ***When we share value together, it becomes valuable.***
 
 공급망관리를 위한 주문관리 시스템 프로젝트 PIOMS는
 Team name PI + 주문관리 ERP인 OMS를 합친 합성어입니다.<br>
