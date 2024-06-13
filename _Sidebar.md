@@ -21,7 +21,7 @@
     <li><a href="https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/wiki/%5BRULE%5D-Team-commit-&-pull-request-Rules">📢Team commit & pull request Rules📢</a></li>
   </ul>
 
-<h1>⌚Proceeding PIOMS Project⌚</h1>
+<h2>⌚Proceeding PIOMS Project⌚</h2>
   <ul>
     <li><a href="https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/wiki/%5BZ%5D-PIOMS-Retrospect">☕PIOMS Retrospect☕</a></li>
   </ul>
