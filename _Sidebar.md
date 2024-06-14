@@ -23,6 +23,6 @@
 
 <h2>⌚Proceeding PIOMS Project⌚</h2>
   <ul>
-    <li><a href="https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/wiki/%5BZ%5D-PIOMS-Retrospect">☕PIOMS Retrospect☕</a></li>
+    <li><a href="https://github.com/beyond-sw-camp/be04-fin-PI.Akatsuki-PIOMS/wiki/PIOMS-Retrospect">☕PIOMS Retrospect☕</a></li>
   </ul>
 
